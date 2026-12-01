@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rangkuman IPAS Semester 1: Peta, Bentang Alam &amp; Iklim</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700&display=swap">
+<style>
+:root{--bg:#f2f8fb;--card:#fff;--ink:#12303f;--mut:#4d6b7a;--line:#cfe2ea;--blue:#1b7fa8;--green:#2f9e60;--sun:#ffc531;--coral:#ef6a5a;--hero:#0e4a63;--hero2:#0a3447;--tint:#e3f2f8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1a22;--card:#12303f;--ink:#e8f4f9;--mut:#9fc0cf;--line:#244a5c;--blue:#5cc3ea;--green:#6bd49a;--tint:#173c4e;--hero:#082a3a;--hero2:#061e2a}}
+:root[data-theme="dark"]{--bg:#0b1a22;--card:#12303f;--ink:#e8f4f9;--mut:#9fc0cf;--line:#244a5c;--blue:#5cc3ea;--green:#6bd49a;--tint:#173c4e;--hero:#082a3a;--hero2:#061e2a}
+html{height:100%;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Nunito,system-ui,sans-serif}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.15;margin:0}
+.hero{background:radial-gradient(circle at 80% 20%,var(--hero),var(--hero2));color:#fff;padding:56px 20px 64px;position:relative;overflow:hidden}
+.hero svg{position:absolute;right:-80px;top:-40px;width:560px;max-width:none;opacity:.22}
+.hero div{max-width:860px;margin:auto;position:relative}
+.hero h1{font-size:clamp(2.2rem,7vw,3.8rem);font-weight:800}
+.hero p{max-width:520px;color:#cfe9f4;margin:14px 0 0;font-size:1.1rem}
+.hero b{background:var(--sun);color:#3a2b00;border-radius:99px;padding:3px 12px;font-size:.9rem;display:inline-block;margin-bottom:14px}
+nav{position:sticky;top:0;z-index:10;background:var(--card);border-bottom:2px solid var(--line);padding-top:env(safe-area-inset-top,0px);display:flex;gap:6px;overflow-x:auto;padding-left:12px;padding-right:12px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:11}
+nav a{flex:none;padding:12px 12px;color:var(--ink);text-decoration:none;font-weight:700;font-size:.92rem;border-bottom:4px solid transparent}
+nav a:hover,nav a:focus-visible{border-color:var(--sun);outline:none}
+main{max-width:860px;margin:auto;padding:8px 16px 60px}
+section{margin-top:44px}
+h2{font-size:1.9rem;color:var(--blue);margin-bottom:4px}
+.sub{color:var(--mut);margin:0 0 16px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:18px 20px;margin:14px 0}
+.card h3{font-size:1.25rem;margin-bottom:6px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.grid .card{margin:0}
+.trick{background:var(--sun);color:#3a2b00;border-radius:14px;padding:12px 16px;margin:14px 0;font-weight:700}
+.trick span{display:block;font-size:1.25rem;font-family:"Baloo 2",sans-serif}
+.def{border-left:6px solid var(--green);background:var(--tint);padding:10px 14px;border-radius:0 12px 12px 0;margin:10px 0}
+.pill{display:inline-block;background:var(--tint);border:1px solid var(--line);border-radius:99px;padding:2px 12px;margin:3px 2px;font-size:.92rem}
+.alami{background:#d7f3e3;color:#145a33;border-color:#a6dfc0}.buatan{background:#ffe6c2;color:#6a3f00;border-color:#f3c985}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:420px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--blue);color:#fff}
+.bar{display:flex;gap:4px;margin:10px 0;height:34px;border-radius:10px;overflow:hidden;font-size:.8rem;font-weight:700;color:#fff;text-align:center;line-height:34px}
+ul{padding-left:20px;margin:6px 0}li{margin:3px 0}
+.fc{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.f{perspective:700px;height:150px;cursor:pointer;background:none;border:0;padding:0;font:inherit;color:inherit}
+.f i{position:absolute;inset:0;border-radius:16px;padding:14px;display:flex;align-items:center;justify-content:center;text-align:center;backface-visibility:hidden;transition:transform .5s;font-style:normal}
+.f{position:relative}
+.f .a{background:var(--blue);color:#fff;font-weight:800;font-family:"Baloo 2",sans-serif;font-size:1.2rem}
+.f .b{background:var(--card);border:2px solid var(--green);transform:rotateY(180deg);font-size:.93rem}
+.f.on .a{transform:rotateY(180deg)}.f.on .b{transform:rotateY(0)}
+.f:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:16px}
+.opt{display:block;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0;cursor:pointer}
+.opt:hover{border-color:var(--blue)}
+.opt.ok{background:#d7f3e3;border-color:var(--green);color:#0e4a28}.opt.no{background:#ffdcd7;border-color:var(--coral);color:#7a1d12}
+.btn{background:var(--blue);color:#fff;border:0;border-radius:99px;padding:10px 22px;font:700 1rem Nunito,sans-serif;cursor:pointer;margin-top:8px}
+#fb{min-height:1.6em;font-weight:700}
+.prog{height:10px;background:var(--line);border-radius:9px;overflow:hidden}.prog div{height:100%;background:var(--green);width:0;transition:width .3s}
+footer{text-align:center;color:var(--mut);padding:24px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+<svg viewBox="0 0 400 400" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><ellipse cx="200" cy="200" rx="190" ry="150"/><ellipse cx="200" cy="200" rx="150" ry="115"/><ellipse cx="190" cy="205" rx="110" ry="80"/><ellipse cx="185" cy="208" rx="70" ry="48"/><ellipse cx="180" cy="210" rx="32" ry="20"/></svg>
+<div><b>IPAS · Rangkuman Belajar Semester 1</b><h1>Peta, Bentang Alam & Iklim</h1><p>Semua yang keluar di soal, dipadatkan jadi mudah diingat. Baca, balik kartu, lalu uji dirimu!</p></div>
+</header>
+<nav><a href="#peta">🗺️ Peta</a><a href="#lintang">🧭 Garis & Skala</a><a href="#alam">⛰️ Bentang Alam</a><a href="#cuaca">🌦️ Cuaca & Iklim</a><a href="#rumah">🌍 Efek Rumah Kaca</a><a href="#kartu">🃏 Kartu Hafalan</a><a href="#kuis">✏️ Latihan</a></nav>
+<main>
+
+<section id="peta"><h2>🗺️ Peta & Komponennya</h2><p class="sub">Peta = gambar permukaan bumi yang diperkecil pada bidang datar.</p>
+<div class="grid">
+<div class="card"><h3>Peta konvensional</h3><ul><li>Dicetak di <b>kertas</b>, kain, atau dinding</li><li>Ukuran <b>tetap</b>, tidak bisa di-zoom</li><li>Sulit diperbarui</li><li>Contoh: peta atlas, peta dinding kelas</li></ul></div>
+<div class="card"><h3>Peta digital</h3><ul><li>Tampil di <b>layar</b> (HP, komputer)</li><li>Bisa <b>di-zoom</b> dan diperbarui cepat</li><li>Ada GPS & petunjuk jalan</li><li>Contoh: Google Maps</li></ul></div></div>
+<div class="card"><h3>Komponen peta: “JOSLIGI”</h3>
+<div class="scroll"><table><tr><th>Komponen</th><th>Fungsi</th></tr>
+<tr><td><b>J</b>udul</td><td>Menunjukkan isi dan wilayah peta</td></tr>
+<tr><td><b>O</b>rientasi (arah mata angin)</td><td>Menunjukkan arah utara, selatan, timur, barat</td></tr>
+<tr><td><b>S</b>kala</td><td>Perbandingan jarak di peta dengan jarak sebenarnya</td></tr>
+<tr><td><b>L</b>egenda</td><td>Penjelasan arti simbol dan warna</td></tr>
+<tr><td><b>I</b>nset</td><td>Peta kecil tambahan untuk memperjelas wilayah</td></tr>
+<tr><td><b>G</b>aris astronomis</td><td>Garis lintang dan bujur (garis khayal)</td></tr>
+<tr><td><b>I</b>sumber & tahun</td><td>Menunjukkan pembuat dan tahun pembuatan</td></tr></table></div></div>
+<div class="trick"><span>🧠 Trik hafal</span>“<b>J</b>alan <b>O</b>rang <b>S</b>emua <b>L</b>ewat <b>I</b>nsan <b>G</b>aris <b>I</b>ndah” — setiap huruf awal = satu komponen.</div>
+<div class="card"><h3>Jenis peta berdasarkan isinya</h3>
+<div class="def"><b>Peta umum</b>: menampilkan banyak hal sekaligus (jalan, sungai, kota, batas wilayah). Contoh: peta Indonesia, peta topografi.</div>
+<div class="def"><b>Peta khusus (tematik)</b>: hanya satu tema. Contoh: peta curah hujan, peta persebaran penduduk, peta jenis tanah.</div></div></section>
+
+<section id="lintang"><h2>🧭 Garis Lintang, Bujur & Skala</h2><p class="sub">Garis khayal = garis yang tidak benar-benar ada di bumi, hanya ada di peta dan globe.</p>
+<div class="grid">
+<div class="card"><h3>Garis lintang ↔</h3><p>Mendatar, <b>sejajar khatulistiwa</b> (0°). Ke utara = LU, ke selatan = LS (sampai 90°).</p><p><b>Manfaat:</b> menentukan letak suatu tempat, <b>membagi daerah iklim</b> (tropis, subtropis, sedang, kutub).</p></div>
+<div class="card"><h3>Garis bujur ↕</h3><p>Tegak, menghubungkan kutub utara–selatan. Garis 0° = <b>Greenwich</b>. Ada BT dan BB.</p><p><b>Manfaat:</b> menentukan letak dan <b>perbedaan waktu</b>.</p></div></div>
+<div class="trick"><span>🧠 Trik hafal</span>Lintang = “<b>lin</b>tang <b>lin</b>tas mendatar” → tidur 😴 (horizontal). Bujur = berdiri tegak.</div>
+<div class="card"><h3>Skala: ukuran pengecilan</h3>
+<p><b>Skala grafis</b> berbentuk garis berukuran. Contoh: <b>1 cm = 5 km</b>.</p>
+<div class="def">Jarak di peta 4 cm → 4 × 5 km = <b>20 km</b> di lapangan.</div>
+<p><b>Skala numerik</b> berbentuk angka, 1 : 500.000 artinya 1 cm di peta = 500.000 cm = <b>5 km</b> sebenarnya.</p></div></section>
+
+<section id="alam"><h2>⛰️ Bentang Alam</h2><p class="sub">Bentang alam = bentuk permukaan bumi. Ada di daratan dan di perairan.</p>
+<div class="card"><h3>Bentang alam daratan</h3>
+<div class="scroll"><table><tr><th>Nama</th><th>Ciri</th></tr>
+<tr><td>Dataran rendah</td><td>Datar, tinggi 0–200 m, subur → sawah, permukiman</td></tr>
+<tr><td>Dataran tinggi</td><td>Datar, di atas 200 m, udara sejuk → kebun teh, sayur</td></tr>
+<tr><td>Pegunungan</td><td>Deretan gunung, tinggi, udara dingin, banyak hutan</td></tr>
+<tr><td>Perbukitan</td><td>Lebih rendah dari gunung (di bawah 500 m)</td></tr>
+<tr><td>Lembah</td><td>Cekungan di antara dua bukit/gunung</td></tr></table></div></div>
+<div class="card"><h3>Bentang alam perairan</h3>
+<ul><li><b>Sungai</b>: air mengalir memanjang menuju laut</li><li><b>Danau</b>: cekungan berisi air, dikelilingi daratan</li><li><b>Laut</b>: perairan asin yang luas</li><li><b>Selat</b>: laut <b>sempit</b> yang <b>menghubungkan</b> dua laut</li><li><b>Teluk</b>: laut yang <b>menjorok</b> ke daratan</li></ul></div>
+<div class="card"><h3>Alami atau buatan?</h3>
+<p><span class="pill alami">🌿 Alami</span> terbentuk sendiri oleh alam: gunung, sungai, danau, laut, lembah, pantai</p>
+<p><span class="pill buatan">🏗️ Buatan</span> dibuat manusia: waduk, bendungan, kanal, sawah terasering, kolam, pelabuhan</p>
+<div class="trick"><span>🧠 Trik hafal</span>Ada <b>tangan manusia</b>? → buatan. Tidak ada? → alami.</div></div>
+<div class="card"><h3>Memanfaatkan bentang alam</h3><p>Dataran rendah → sawah & kota. Pegunungan → wisata, PLTA. Pantai & laut → ikan, pelabuhan, wisata. Dataran tinggi → kebun teh & sayur.</p></div>
+<div class="card"><h3>🌳 Hutan harus dijaga</h3><p>Hutan menyerap air hujan, menahan tanah, dan menghasilkan oksigen. Hutan gundul → <b>banjir dan longsor</b>.</p></div></section>
+
+<section id="cuaca"><h2>🌦️ Cuaca, Iklim & Musim</h2><p class="sub">Tiga kata mirip, tapi beda waktu dan wilayahnya.</p>
+<div class="scroll"><table><tr><th></th><th>Cuaca</th><th>Iklim</th><th>Musim</th></tr>
+<tr><td><b>Arti</b></td><td>Keadaan udara sesaat</td><td>Rata-rata cuaca lama</td><td>Pembagian waktu setahun menurut iklim</td></tr>
+<tr><td><b>Waktu</b></td><td>Jam / hari</td><td>± 30 tahun</td><td>Bulanan</td></tr>
+<tr><td><b>Wilayah</b></td><td>Sempit</td><td>Luas</td><td>Luas</td></tr>
+<tr><td><b>Contoh</b></td><td>“Pagi ini hujan”</td><td>Indonesia beriklim tropis</td><td>Musim kemarau</td></tr></table></div>
+<div class="trick"><span>🧠 Trik hafal</span>Cuaca = <b>C</b>epat berubah. Iklim = <b>I</b>ni kebiasaan bertahun-tahun.</div>
+<div class="card"><h3>Dua musim di Indonesia</h3>
+<div class="bar"><div style="flex:6;background:#d99a00">☀️ Kemarau (± Mei–Okt)</div><div style="flex:6;background:#1b7fa8">🌧️ Hujan (± Okt–Apr)</div></div>
+<p>Indonesia dilalui <b>garis khatulistiwa</b> → beriklim <b>tropis</b> → hanya punya <b>2 musim</b>.</p></div>
+<div class="card"><h3>Iklim di globe</h3>
+<ul><li>Dekat khatulistiwa: <b>tropis</b> (2 musim: hujan & kemarau)</li><li>Subtropis & sedang: <b>4 musim</b> (semi, panas, gugur, dingin)</li><li>Dekat kutub: <b>dingin</b> (musim dingin sangat panjang)</li></ul></div>
+<div class="card"><h3>🔥 Karhutla (kebakaran hutan dan lahan)</h3><p>Penyebab alami: <b>kemarau panjang</b> + suhu tinggi + tanah/gambut kering + petir. Iklim tropis Indonesia punya musim kemarau, jadi lahan mudah kering dan terbakar.</p></div></section>
+
+<section id="rumah"><h2>🌍 Efek Rumah Kaca</h2><p class="sub">Seperti selimut tebal yang menahan panas di bumi.</p>
+<div class="def">Gas rumah kaca (karbon dioksida, metana, dll.) menahan panas matahari di atmosfer. Sedikit = bumi hangat (baik). <b>Terlalu banyak = pemanasan global.</b></div>
+<div class="grid">
+<div class="card"><h3>😷 Penyebab (ulah manusia)</h3><ul><li>Asap kendaraan & pabrik</li><li>Membakar sampah & hutan</li><li>Menebang pohon sembarangan</li><li>Boros listrik</li></ul></div>
+<div class="card"><h3>⚠️ Dampak</h3><ul><li>Es kutub mencair</li><li>Air laut naik → banjir rob</li><li>Cuaca ekstrem, kekeringan</li><li>Gagal panen, hewan punah</li></ul></div>
+<div class="card"><h3>💚 Solusi</h3><ul><li>Tanam pohon</li><li>Hemat listrik</li><li>Jalan kaki, sepeda, angkutan umum</li><li>Daur ulang (3R), tidak bakar sampah</li></ul></div></div>
+<div class="trick"><span>🧠 Trik hafal</span>Penyebab: <b>asap + tebang + boros</b>. Solusi: <b>tanam + hemat + 3R</b>.</div></section>
+
+<section id="kartu"><h2>🃏 Kartu Hafalan</h2><p class="sub">Ketuk kartu, jawab dalam hati dulu, baru balik.</p><div class="fc" id="fc"></div></section>
+
+<section id="kuis"><h2>✏️ Latihan Kilat</h2><p class="sub">10 soal singkat. Pilih jawaban, lihat penjelasannya.</p>
+<div class="card"><div class="prog"><div id="pg"></div></div><h3 id="q" style="margin-top:14px"></h3><div id="o"></div><div id="fb"></div><button class="btn" id="nx" hidden>Lanjut</button></div></section>
+</main>
+<footer>Semangat belajar! Kamu pasti bisa 🌟</footer>
+
+<script>
+var cards=[["Peta","Gambar permukaan bumi yang diperkecil pada bidang datar"],["Skala","Perbandingan jarak di peta dengan jarak sebenarnya"],["Legenda","Penjelasan arti simbol dan warna pada peta"],["Inset","Peta kecil tambahan untuk memperjelas suatu wilayah"],["Garis lintang","Garis khayal mendatar sejajar khatulistiwa; membagi daerah iklim"],["Garis bujur","Garis khayal tegak kutub ke kutub; 0° = Greenwich"],["Selat","Perairan sempit yang menghubungkan dua laut"],["Teluk","Laut yang menjorok ke daratan"],["Dataran rendah","Datar, tinggi 0–200 m, subur"],["Bentang alam buatan","Dibuat manusia: waduk, bendungan, kanal, terasering"],["Cuaca","Keadaan udara sesaat di wilayah sempit"],["Iklim","Rata-rata cuaca dalam waktu lama (± 30 tahun) di wilayah luas"],["Musim di Indonesia","Dua: kemarau dan hujan, karena iklim tropis"],["Efek rumah kaca","Gas rumah kaca menahan panas matahari di atmosfer bumi"]];
+var fc=document.getElementById("fc");
+cards.forEach(function(c){var b=document.createElement("button");b.className="f";b.type="button";b.innerHTML="<i class=a></i><i class=b></i>";b.children[0].textContent=c[0];b.children[1].textContent=c[1];b.onclick=function(){b.classList.toggle("on")};fc.appendChild(b)});
+var Q=[["Bagian peta yang menjelaskan arti simbol dan warna adalah…",["Skala","Legenda","Inset"],1,"Legenda = penjelasan simbol dan warna."],
+["Ciri peta konvensional adalah…",["Bisa di-zoom","Dicetak di kertas dan ukurannya tetap","Memakai GPS"],1,"Peta konvensional dicetak, ukurannya tetap."],
+["Skala 1 cm = 5 km. Jarak di peta 6 cm, jarak sebenarnya…",["11 km","30 km","60 km"],1,"6 × 5 km = 30 km."],
+["Manfaat garis lintang adalah…",["Menentukan perbedaan waktu","Membagi daerah iklim","Menunjukkan tahun peta"],1,"Lintang membagi daerah iklim; bujur menentukan waktu."],
+["Perairan sempit yang menghubungkan dua laut disebut…",["Teluk","Danau","Selat"],2,"Selat menghubungkan dua laut."],
+["Manakah bentang alam buatan?",["Waduk","Danau Toba","Lembah"],0,"Waduk dibuat manusia."],
+["Keadaan udara sesaat di wilayah sempit disebut…",["Iklim","Cuaca","Musim"],1,"Cuaca bersifat sesaat."],
+["Indonesia hanya punya dua musim karena…",["Dilalui khatulistiwa (iklim tropis)","Dekat kutub","Banyak gunung"],0,"Dekat khatulistiwa → tropis → hujan dan kemarau."],
+["Kegiatan yang menambah efek rumah kaca adalah…",["Menanam pohon","Membakar sampah","Naik sepeda"],1,"Membakar sampah melepas gas rumah kaca."],
+["Dampak pemanasan global adalah…",["Es kutub mencair","Es kutub bertambah","Laut menyusut"],0,"Es mencair, air laut naik."]];
+var i=0,s=0,done=false,q=document.getElementById("q"),o=document.getElementById("o"),fb=document.getElementById("fb"),nx=document.getElementById("nx"),pg=document.getElementById("pg");
+function show(){done=false;fb.textContent="";nx.hidden=true;pg.style.width=(i/Q.length*100)+"%";q.textContent=(i+1)+". "+Q[i][0];o.innerHTML="";
+Q[i][1].forEach(function(t,k){var b=document.createElement("button");b.className="opt";b.textContent=t;b.onclick=function(){if(done)return;done=true;var r=k===Q[i][2];if(r)s++;b.classList.add(r?"ok":"no");o.children[Q[i][2]].classList.add("ok");fb.textContent=(r?"Benar! 🎉 ":"Belum tepat. ")+Q[i][3];nx.hidden=false;nx.textContent=i<Q.length-1?"Lanjut":"Lihat nilai"};o.appendChild(b)})}
+nx.onclick=function(){i++;if(i<Q.length){show();return}pg.style.width="100%";q.textContent="Nilaimu: "+s+" dari "+Q.length+(s>=8?" 🏆 Hebat!":s>=5?" 👍 Bagus, ulangi sekali lagi!":" 💪 Baca rangkuman lagi, lalu coba lagi!");o.innerHTML="";fb.textContent="";nx.textContent="Ulangi";nx.onclick=function(){i=0;s=0;nx.onclick=null;location.reload()}};
+show();
+</script>
+</body>
+</html>

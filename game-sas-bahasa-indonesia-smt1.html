@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Latihan Soal SAS Bahasa Indonesia Semester 1</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap">
+<style>
+:root{--bg:#d9ecff;--card:#fff;--ink:#12265a;--mut:#4a5b86;--pri:#2f5bea;--ok:#14803c;--okb:#d6f5e0;--no:#b3261e;--nob:#fde0dd;--gold:#f5b700;--line:#b9cdf0;--font:'Baloo 2',system-ui,'Segoe UI',sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e1a3a;--card:#182750;--ink:#eaf0ff;--mut:#aebbe0;--pri:#7fa0ff;--ok:#7be0a0;--okb:#14402a;--no:#ff9c94;--nob:#4a1d1a;--line:#2f437d}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1a3a;--card:#182750;--ink:#eaf0ff;--mut:#aebbe0;--pri:#7fa0ff;--ok:#7be0a0;--okb:#14402a;--no:#ff9c94;--nob:#4a1d1a;--line:#2f437d}
+*,*::before,*::after{box-sizing:border-box}
+html,body{min-height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 1.1rem/1.5 var(--font)}
+#app{max-width:640px;margin:0 auto;padding:1rem 1rem 3rem}
+button,input,textarea{font:inherit;color:inherit}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.hero{text-align:center;padding-top:2.5rem}
+.hero .k{font-size:5rem;line-height:1;display:inline-block;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px)}}
+h1{font-size:2.3rem;font-weight:800;margin:.4rem 0;line-height:1.1}
+.hero p{color:var(--mut);margin:.3rem 0 1.2rem}
+input#nm,textarea,input#in{width:100%;border:3px solid var(--line);border-radius:14px;padding:.7rem 1rem;background:var(--card)}
+textarea{min-height:110px;resize:vertical}
+.go{display:block;width:100%;margin-top:.9rem;background:var(--pri);color:#fff;border:0;border-radius:16px;padding:.8rem;font-weight:800;font-size:1.2rem;box-shadow:0 5px 0 rgba(0,0,0,.25);cursor:pointer}
+:root[data-theme="dark"] .go{color:#0e1a3a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .go{color:#0e1a3a}}
+.go:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.25)}
+.hud{display:flex;justify-content:space-between;font-weight:800;margin-bottom:.4rem}
+.map{display:flex;justify-content:space-between;margin-bottom:.8rem}
+.map i{font-style:normal;font-size:1.6rem;width:2.6rem;height:2.6rem;display:grid;place-items:center;border-radius:50%;background:var(--card);border:3px solid var(--line);opacity:.55}
+.map i.d{opacity:1;border-color:var(--ok)}.map i.c{opacity:1;border-color:var(--gold);transform:scale(1.15)}
+.card{background:var(--card);border-radius:20px;padding:1.1rem;box-shadow:0 6px 0 var(--line)}
+.wn{font-weight:800;color:var(--pri);margin-bottom:.3rem}
+blockquote{margin:.4rem 0 .8rem;padding:.6rem .9rem;border-left:6px solid var(--gold);background:var(--bg);border-radius:10px;font-weight:500}
+h2{font-size:1.25rem;margin:.2rem 0 .8rem;line-height:1.35}
+.opt{display:block;width:100%;text-align:left;margin:.5rem 0;padding:.65rem .9rem;border:3px solid var(--line);border-radius:14px;background:var(--card);cursor:pointer;font-weight:600}
+.opt b{display:inline-block;width:1.8rem;color:var(--pri)}
+.opt.sel{border-color:var(--pri);background:var(--bg)}
+.opt.ok{border-color:var(--ok);background:var(--okb)}.opt.no{border-color:var(--no);background:var(--nob)}
+.row{display:flex;gap:.6rem}.row .opt{text-align:center;font-weight:800;font-size:1.2rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}.chips .opt{width:auto;margin:0}
+.fb{margin-top:1rem;border-radius:14px;padding:.8rem 1rem}.fb.g{background:var(--okb)}.fb.b{background:var(--nob)}
+.fb p{margin:.2rem 0}
+.small{color:var(--mut);font-size:.95rem;margin:.2rem 0}
+.big{font-size:3rem;text-align:center;margin:.2rem 0}
+.stars{font-size:2.6rem;text-align:center}
+.nl{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0}.nl span{background:var(--nob);color:var(--no);border-radius:10px;padding:.1rem .6rem;font-weight:800}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{border:1px solid var(--line);padding:.35rem .55rem;text-align:left}th{background:var(--bg)}.in{padding:.3rem .2rem}details{border:2px solid var(--line);border-radius:12px;margin:.5rem 0;padding:.3rem .7rem}summary{cursor:pointer;font-weight:700}.cf{position:fixed;top:-2rem;font-size:1.8rem;animation:fall 3s linear forwards;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.cf{display:none}.hero .k{animation:none}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const W=[["🏝️","Pulau Pilihan"],["🌋","Gunung Dua Jawaban"],["🌲","Hutan Benar-Salah"],["🏞️","Danau Jodoh"],["🕳️","Gua Isian"],["🏰","Istana Uraian"]];
+const B=["bermakna menghasilkan","bermakna melakukan kegiatan","Siapa","Di mana","generalisasi"];
+const PT={pg:10,pgk:15,bs:10,jd:10,is:15,ur:20};
+const M="ds ds br ar ip wc ps br ip ar br br 5w ps ip br br 5w 5w ar ar wc br wc wc ip br wc ip ps".split(" "),MN={ds:"Teks deskripsi",br:"Imbuhan ber-",ar:"Paragraf argumentasi",ip:"Ide pokok dan ide pendukung",wc:"Wawancara","5w":"Kata tanya dan 5W+1H",ps:"Majas personifikasi"};
+const P=(p,q,o,a,e)=>({t:"pg",p,q,o,a,e}),K=(p,q,o,a,e)=>({t:"pgk",p,q,o,a,e}),S=(q,a,e)=>({t:"bs",q,a,e}),J=(q,a,e)=>({t:"jd",q,a,e}),I=(q,k,e)=>({t:"is",q,k,e}),U=(p,q,k,e)=>({t:"ur",p,q,k,e});
+const D=[
+P("Taman sekolah kami luas dan asri. Di tengahnya ada kolam berisi ikan koi oranye. Pohon mangga rindang berdiri di sudut taman. Udara terasa sejuk.","Teks tersebut termasuk jenis teks ....",["deskripsi","narasi","argumentasi","prosedur"],0,"Teks hanya menggambarkan keadaan taman, jadi itu deskripsi."),
+P("Perpustakaan sekolah kami berada di sebelah ruang guru. Rak bukunya tertata rapi. Meja baca panjang ada di tengah ruangan.","Topik yang dibahas dalam teks adalah ....",["keindahan taman sekolah","perpustakaan sekolah","kegiatan membaca di rumah","tata tertib sekolah"],1,"Semua kalimat membahas perpustakaan sekolah."),
+P("Pagi itu sekolah kami tampak ramai. Pohon rindang memayungi halaman. Murid-murid bermain di lapangan. Suara tawa terdengar riang.","Kata berimbuhan ber- pada teks adalah ....",["memayungi","bermain","terdengar","halaman"],1,"Bermain = ber- + main."),
+P("Siswa sebaiknya membawa botol minum sendiri. Botol yang dipakai berulang kali mengurangi sampah plastik. Selain itu, air dari rumah lebih terjamin bersih.","Paragraf tersebut argumentasi karena ....",["menceritakan peristiwa berurutan","memuat pendapat yang diperkuat alasan","menggambarkan benda dengan pancaindra","menjelaskan langkah-langkah"],1,"Ada pendapat (sebaiknya) dan alasan: itu ciri argumentasi."),
+P("Arus sungai di pegunungan sangat deras. Airnya meliuk di antara bebatuan. Percikan air membumbung saat menerjang batu besar.","Ide pokok paragraf tersebut adalah ....",["arus sungai di pegunungan sangat deras","air meliuk di antara bebatuan","air menerjang batu besar","percikan air membumbung tinggi"],0,"Ide pokok ada di kalimat pertama, kalimat lain menjelaskan."),
+K("","Dua jenis wawancara berdasarkan cara pelaksanaannya adalah ....",["wawancara langsung","wawancara tidak langsung","wawancara cepat","wawancara pendek"],[0,1],"Cara pelaksanaan: bertatap muka (langsung) atau lewat perantara (tidak langsung)."),
+K("","Kalimat yang menggunakan majas personifikasi adalah ....",["Angin berbisik lembut di telinga pohon.","Ayah membaca koran di teras.","Ombak menari di tepi pantai.","Adik makan nasi dengan lahap."],[0,2],"Angin berbisik dan ombak menari: benda bertingkah seperti orang."),
+K("Setiap pagi, kami berbaris di halaman. Murid harus berpakaian rapi dan memakai sepatu hitam. Kami wajib membuang sampah pada tempatnya.","Dua kata berimbuhan ber- pada paragraf adalah ....",["berbaris","memakai","berpakaian","membuang"],[0,2],"Berbaris dan berpakaian memakai awalan ber-."),
+K("Berolahraga teratur sangat bermanfaat bagi kesehatan. Olahraga membuat jantung bekerja lebih kuat. Tubuh menjadi bugar dan tidak mudah lelah.","Pernyataan yang tepat tentang ide pokok dan ide pendukung adalah ....",["Ide pokoknya: olahraga teratur bermanfaat bagi kesehatan.","Ide pendukungnya: olahraga membuat orang cepat lelah.","“Olahraga membuat jantung bekerja lebih kuat” adalah ide pendukung.","Ide pokok ada di kalimat terakhir."],[0,2],"Ide pokok di kalimat pertama; kalimat tentang jantung menjelaskannya."),
+K("Sekolah sebaiknya mengadakan kegiatan memilah sampah. Kegiatan ini membuat lingkungan lebih bersih. Murid juga belajar peduli lingkungan sejak dini.","Dua alasan yang mendukung pendapat penulis adalah ....",["lingkungan sekolah lebih bersih","sampah dibuang ke sungai","murid belajar peduli lingkungan sejak dini","murid libur lebih lama"],[0,2],"Alasan harus ada di teks dan sejalan dengan pendapat."),
+S("“Adi bersepatu baru.” Kata bersepatu bermakna sama dengan memakai sepatu.",1,"Bersepatu = memakai sepatu."),
+S("“Rina berlari di lapangan.” Imbuhan ber- pada berlari bermakna memiliki lari.",0,"Berlari = melakukan kegiatan lari, bukan memiliki."),
+S("Berita yang lengkap memuat unsur apa, siapa, di mana, kapan, mengapa, dan bagaimana.",1,"Itulah 5W+1H: Ada Susu Di Kulkas Milik Bibi."),
+S("“Matahari menyapa bumi dengan hangat” bukan personifikasi karena matahari tidak digambarkan seperti manusia.",0,"Matahari digambarkan seperti manusia yang menyapa, jadi itu personifikasi."),
+S("Ide pendukung adalah gagasan yang menjelaskan atau mendukung ide pokok.",1,"Ranting dan daun menempel pada batang pohon (ide pokok)."),
+J("“Pohon apel di kebun Kakek berbuah lebat.” Makna ber- pada kata berbuah adalah ....",0,"Berbuah = menghasilkan buah."),
+J("“Adik bermain layang-layang.” Makna ber- pada kata bermain adalah ....",1,"Bermain = melakukan kegiatan."),
+J("Bu Guru ingin tahu orang yang menemukan dompet. Kata tanya yang tepat adalah ....",2,"Yang ditanyakan adalah orang: Siapa."),
+J("Budi ingin tahu tempat upacara bendera diadakan. Kata tanya yang tepat adalah ....",3,"Yang ditanyakan adalah tempat: Di mana."),
+J("Menarik kesimpulan umum dari fakta-fakta khusus disebut pola ....",4,"Banyak fakta kecil jadi satu kesimpulan umum: generalisasi."),
+I("Paragraf yang berisi pernyataan dan alasan untuk menguatkan pendapat disebut paragraf ....",["argumentasi"],"Jawaban: argumentasi."),
+I("Orang yang memberi informasi atau menjawab pertanyaan dalam wawancara disebut ....",["narasumber"],"Jawaban: narasumber."),
+I("Kakek berambut putih. Imbuhan ber- pada kata berambut bermakna ....",["memiliki","mempunyai"],"Jawaban: memiliki."),
+I("Pewawancara: “Apa penyebab kebakaran hutan?” Narasumber: “Puntung rokok yang dibuang sembarangan.” Pewawancara: “Bagaimana cara mencegahnya?” Narasumber: “Jangan membakar sampah di hutan.” Topik wawancara adalah ....",["kebakaran"],"Jawaban: pencegahan kebakaran hutan."),
+I("Jawaban narasumber dicatat pada bagian ........ laporan wawancara.",["hasil","isi"],"Jawaban: hasil wawancara."),
+U("","Jelaskan pengertian paragraf!",["kalimat|kumpulan","hubung|kait","ide pokok|satu ide|satu gagasan"],"Contoh jawaban: kumpulan kalimat yang saling berhubungan dan membahas satu ide pokok."),
+U("","Buatlah dua kalimat memakai kata ber- yang bermakna tindakan atau kegiatan!",["\\bber\\w+","[.!?].*\\bber\\w+"],"Contoh: Adik berenang di sungai. Kami berjalan ke sekolah."),
+U("","Susunlah dua pertanyaan wawancara tentang hobi dan minat teman sekelas!",["\\?","\\?.*\\?","apa|siapa|di mana|kapan|mengapa|bagaimana"],"Contoh: Apa hobimu? Mengapa kamu menyukai hobi itu?"),
+U("Menjaga kesehatan sangat penting bagi anak-anak. Makan makanan bergizi membuat tubuh kuat. Tidur cukup membuat badan segar. Mencuci tangan mencegah penyakit.","Tentukan ide pokok dan dua ide pendukung paragraf!",["kesehatan","makan|gizi","tidur|cuci|mencuci"],"Ide pokok: menjaga kesehatan penting bagi anak. Pendukung: makan bergizi; tidur cukup (atau cuci tangan)."),
+U("Matahari mengintip dari balik bukit. Ayam jantan berkokok di halaman. Petani berjalan ke sawah. Angin berbisik lembut di sela padi.","Tuliskan dua kalimat personifikasi dari paragraf!",["mengintip","berbisik"],"Matahari mengintip dari balik bukit. Angin berbisik lembut di sela padi.")
+];
+const $=s=>document.querySelector(s),app=$("#app"),pick=a=>a[Math.floor(Math.random()*a.length)];
+let i,score,base,streak,res,name,done;
+function title(){
+ app.innerHTML=`<div class=hero><div class=k>🦉</div><h1>Petualangan Bahasa Kiko</h1><p>Bantu Kiko si burung hantu menjelajahi 6 tempat seru. Ada 30 soal Bahasa Indonesia menunggumu!</p><label class=small for=nm>Siapa namamu?</label><input id=nm maxlength=30 autocomplete=off placeholder="Tulis namamu"><button class=go id=st>Mulai petualangan</button><div id=gr></div></div>`;
+ $("#st").onclick=()=>{name=$("#nm").value.trim()||"Teman Kiko";score=0;base=0;streak=0;res=[];lvN=[];lvD=Array(6).fill(false);menu()};chkGuru();
+}
+function show(){
+ done=false;const d=D[i],wi=LVL-1,w=LI[wi];
+ const hint={pgk:"Pilih 2 jawaban, lalu tekan Periksa.",is:"Ketik jawabanmu, lalu tekan Periksa.",ur:"Tulis jawabanmu dengan kalimat lengkap, lalu tekan Kirim. Guru yang akan menilainya.",jd:"Pilih satu jawaban yang cocok."}[d.t]||"";
+ let a="";
+ if(d.t=="pg"||d.t=="pgk")a=d.o.map((x,k)=>`<button class=opt data-k=${k}><b>${"ABCD"[k]}</b>${x}</button>`).join("");
+ if(d.t=="bs")a=`<div class=row><button class=opt data-k=1>Benar</button><button class=opt data-k=0>Salah</button></div>`;
+ if(d.t=="jd")a=`<div class=chips>${B.map((x,k)=>`<button class=opt data-k=${k}>${x}</button>`).join("")}</div>`;
+ if(d.t=="is")a=`<input id=in autocomplete=off aria-label="Jawabanmu">`;
+ if(d.t=="ur")a=`<textarea id=in aria-label="Jawabanmu"></textarea>`;
+ if(d.t=="pgk"||d.t=="is"||d.t=="ur")a+=`<button class=go id=chk>${d.t=="ur"?"Kirim ke guru":"Periksa"}</button>`;
+ app.innerHTML=`<div class=hud><span>⭐ ${score}</span><span>Soal ${qi+1} dari ${Q.length}</span><span>${streak>1?"🔥 "+streak:"&nbsp;"}</span></div><div class=map>${LI.map((x,k)=>`<i class="${k<wi?"d":k==wi?"c":""}" title="${x[1]}">${x[0]}</i>`).join("")}</div><div class=card><div class=wn>${w[0]} ${w[1]}</div>${d.p?`<blockquote>${d.p}</blockquote>`:""}<h2>${d.q}</h2><p class=small>${hint}</p><div id=ans>${a}</div><div id=fb aria-live=polite></div></div>`;
+ const o=[...app.querySelectorAll(".opt")];
+ if(d.t=="pgk"){o.forEach(b=>b.onclick=()=>!done&&b.classList.toggle("sel"));$("#chk").onclick=()=>{const s=o.filter(b=>b.classList.contains("sel")).map(b=>+b.dataset.k);if(s.length!=2){$("#fb").innerHTML=`<p class=small>Pilih tepat 2 jawaban dulu ya.</p>`;return}
+  if(done)return;mark(o,d.a,s);fin(s.every(k=>d.a.includes(k)),PT.pgk,"",s)}}
+ else if(d.t=="is"||d.t=="ur"){$("#chk").onclick=()=>{if(done)return;const raw=$("#in").value.trim(),v=raw.toLowerCase();if(!v){$("#fb").innerHTML=`<p class=small>Tulis jawabanmu dulu ya.</p>`;return}
+  if(d.t=="is"){fin(d.k.some(k=>v.includes(k)),PT.is,"",raw)}
+  else{done=true;res[i]={ok:null,p:0,a:raw};$("#in").disabled=true;$("#chk").remove();$("#fb").innerHTML=`<div class="fb g"><p><b>📨 Jawabanmu terkirim ke guru.</b></p><p>Soal uraian dinilai oleh guru.</p><button class=go id=nx>${qi<Q.length-1?"Lanjut":"Selesai level"}</button></div>`;$("#nx").focus();$("#nx").onclick=nxt}}}
+ else o.forEach(b=>b.onclick=()=>{if(done)return;const k=+b.dataset.k;mark(o,[d.a],[k]);fin(k==d.a,PT[d.t],"",k)});
+}
+function mark(o,c,s){o.forEach(b=>{const k=+b.dataset.k;b.classList.remove("sel");if(c.includes(k))b.classList.add("ok");else if(s.includes(k))b.classList.add("no")})}
+function fin(ok,p,x,ans){
+ done=true;const d=D[i];res[i]={ok,p,a:ans};streak=ok?streak+1:0;const bn=ok&&streak>=3?5:0;score+=p+bn;base+=p;lvP+=p;
+ const t=ok?pick(["Hebat!","Keren!","Betul sekali!","Mantap!"]):(p>0?"Hampir benar!":"Belum tepat.");
+ $("#fb").innerHTML=`<div class="fb ${ok?"g":"b"}"><p><b>${ok?"✅":p>0?"🟡":"💡"} ${t}</b> ${p>0?"+"+p:""}${bn?" 🔥 Bonus +5":""}</p><p>${d.e}</p>${x||""}<button class=go id=nx>${qi<Q.length-1?"Lanjut":"Selesai level"}</button></div>`;
+ $("#nx").focus();$("#nx").onclick=nxt;
+}
+function end(){
+ const n=Math.round(base/300*100),s=n>=90?3:n>=70?2:n>=50?1:0,ju=n>=90?"Jagoan Bahasa Indonesia 🏆":n>=75?"Petualang Hebat 🌟":n>=60?"Penjelajah Rajin 💪":"Terus berlatih, kamu pasti bisa! 🌱";
+ const bad=res.map((r,k)=>r.ok!==false?"":`<span>${k+1}</span>`).join("");
+ app.innerHTML=`<div class=hero><div class=big>🦉</div><h1 id=rn></h1><p>${ju}</p></div><div class=card><div class=stars>${"⭐".repeat(s)}${"☆".repeat(3-s)}</div><h2 style="text-align:center">Nilai soal 1–25: ${n}</h2><p class=small style="text-align:center">Jawaban uraian (soal 26–30) dinilai oleh guru.</p><p class=small style="text-align:center">${lvN.map((v,k)=>LI[k][1]+": "+v).join(" | ")}</p><p class=small id=sv style="text-align:center">Menyimpan hasil...</p>${bad?`<p class=small>Soal yang perlu dilatih lagi:</p><div class=nl>${bad}</div>`:`<p class=small>Semua soal benar. Luar biasa!</p>`}<button class=go id=ag>Main lagi</button></div>`;
+ $("#rn").textContent="Selamat, "+name+"!";$("#ag").onclick=title;save();
+ if(n>=75&&!matchMedia("(prefers-reduced-motion:reduce)").matches)for(let k=0;k<30;k++){const c=document.createElement("span");c.className="cf";c.textContent=pick(["🎉","⭐","✨","🎈"]);c.style.left=Math.random()*95+"vw";c.style.animationDelay=Math.random()*1.5+"s";document.body.appendChild(c);setTimeout(()=>c.remove(),5000)}
+}
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+async function save(){const el=$("#sv");try{const db=window.claude&&await claude.use("db");if(!db){el.textContent="Mode latihan: hasil belum terkirim ke guru.";return}
+ const u=await claude.use("user"),id=u?await u.id():null;if(!id){el.textContent="Hasil belum terkirim: masuk ke akun dulu agar tersimpan untuk guru.";return}
+ await db.collection("hasil").doc(id).set({nama:name,ts:Date.now(),base,score,res:res.map(r=>({o:r.ok===undefined?null:r.ok,p:r.p,a:r.a===undefined?null:r.a})),ur:null});
+ el.textContent="✅ Hasilmu sudah terkirim ke guru."}catch(e){el.textContent="Hasil belum bisa terkirim ke guru."}}
+async function chkGuru(){try{const u=window.claude&&await claude.use("user");if(u&&await u.canEdit()){const g=$("#gr");if(g){g.innerHTML=`<button class=go id=gb style="background:var(--ok)">📊 Rekap guru</button>`;$("#gb").onclick=guru}}}catch(e){}}
+let G=[];
+function nilai(r){const o=Math.round(r.base/300*100);let u=null,f=null;if(r.ur){u=r.ur.reduce((a,b)=>a+b,0);f=Math.round((r.base+u)/4)}return{o,u,f}}
+async function guru(){app.innerHTML=`<div class=hero><h1>Rekap Guru</h1><p>Memuat hasil...</p></div>`;
+ try{const db=await claude.use("db");const s=await db.collection("hasil").get();G=s.docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>a.ts-b.ts)}catch(e){app.innerHTML=`<div class=card><p>Hasil belum bisa dimuat.</p><button class=go id=bk>Kembali</button></div>`;$("#bk").onclick=title;return}
+ drawG()}
+function drawG(){const n=G.length,avg=n?Math.round(G.reduce((a,r)=>a+nilai(r).o,0)/n):0,pend=G.filter(r=>!r.ur).length,mt={};
+ G.forEach(r=>r.res.forEach((x,k)=>{const m=M[k],t=mt[m]=mt[m]||{a:0,b:0};if(k<25){t.b++;t.a+=x.o?1:0}else if(r.ur){t.b++;t.a+=r.ur[k-25]/20}}));
+ const ps=[...Array(25)].map((_,k)=>n?Math.round(G.filter(r=>r.res[k]&&r.res[k].o).length/n*100):0);
+ app.innerHTML=`<div class=hud><button class=opt style="width:auto;margin:0" id=bk>← Kembali</button><b>Rekap guru</b></div>
+<div class=card><h2>Ringkasan</h2><p>Murid: <b>${n}</b> | Rata-rata nilai soal 1–25: <b>${avg}</b> | Uraian belum dinilai: <b>${pend}</b></p><button class=go id=csv>Unduh CSV (Excel/Google Sheets)</button></div>
+<div class=card style="margin-top:1rem"><h2>Rekap nilai</h2><div class=tw><table><tr><th>Nama</th><th>Soal 1–25</th><th>Uraian</th><th>Akhir</th></tr>${G.map(r=>{const v=nilai(r);return`<tr><td>${esc(r.nama)}</td><td>${v.o}</td><td>${v.u===null?"belum":v.u}</td><td>${v.f===null?"-":v.f}</td></tr>`}).join("")}</table></div></div>
+<div class=card style="margin-top:1rem"><h2>Analisis per materi</h2><div class=tw><table><tr><th>Materi</th><th>Penguasaan</th><th>Status</th></tr>${Object.keys(mt).map(m=>{const t=mt[m],p=t.b?Math.round(t.a/t.b*100):0;return`<tr><td>${MN[m]}</td><td>${p}%</td><td>${p<60?"Perlu diulang":p<80?"Cukup":"Baik"}</td></tr>`}).join("")}</table></div></div>
+<div class=card style="margin-top:1rem"><h2>Analisis per jenis soal</h2><div class=tw><table><tr><th>Jenis soal</th><th>Penguasaan</th><th>Status</th></tr>${[1,2,3,4,5,6].map(l=>{let a=0,b=0;G.forEach(r=>r.res.forEach((x,k)=>{if(LV[k]!=l)return;if(k<25){b++;a+=x.o?1:0}else if(r.ur){b++;a+=r.ur[k-25]/20}}));const p=b?Math.round(a/b*100):0;return`<tr><td>${LI[l-1][1]}</td><td>${p}%</td><td>${p<60?"Perlu diulang":p<80?"Cukup":"Baik"}</td></tr>`}).join("")}</table></div></div>
+<div class=card style="margin-top:1rem"><h2>Analisis per soal</h2><p class=small>Persen murid yang benar (merah = di bawah 60%)</p><div class=nl>${ps.map((p,k)=>`<span style="${p<60?"":"background:var(--okb);color:var(--ok)"}">${k+1}: ${p}%</span>`).join("")}</div></div>
+<div class=card style="margin-top:1rem"><h2>Menilai uraian</h2>${n?G.map((r,ri)=>`<details><summary>${esc(r.nama)} ${r.ur?"✅ sudah dinilai":"⏳ belum dinilai"}</summary><div class=in>${[0,1,2,3,4].map(j=>{const d=D[25+j],a=(r.res[25+j]||{}).a||"",h=d.k.map(k=>new RegExp(k,"i").test(a)),c=h.filter(Boolean).length,sg=Math.round(20*c/d.k.length);return`<p><b>${26+j}.</b> ${d.q}</p>${d.p?`<blockquote>${d.p}</blockquote>`:""}<p class=small>Jawaban murid:</p><blockquote>${esc(a)||"(kosong)"}</blockquote><p class=small>Kata kunci otomatis: ${c} dari ${d.k.length} terdeteksi, saran nilai ${sg}. Kunci: ${d.e}</p><label class=small>Nilai (0–20) <input type=number min=0 max=20 value="${r.ur?r.ur[j]:sg}" class=ni data-r=${ri} style="width:5rem"></label>`}).join("")}<button class=go data-sv=${ri}>Simpan nilai</button></div></details>`).join(""):"<p>Belum ada hasil.</p>"}</div>`;
+ $("#bk").onclick=title;$("#csv").onclick=csv;
+ app.querySelectorAll("[data-sv]").forEach(b=>b.onclick=async()=>{const ri=+b.dataset.sv,v=[...app.querySelectorAll(`.ni[data-r="${ri}"]`)].map(x=>Math.max(0,Math.min(20,+x.value||0)));
+  try{const db=await claude.use("db");await db.collection("hasil").doc(G[ri].id).update({ur:v});G[ri].ur=v;drawG()}catch(e){b.textContent="Gagal menyimpan, coba lagi"}})}
+async function csv(){const q=s=>'"'+String(s).replace(/"/g,'""')+'"',h=["Nama","Waktu","Nilai soal 1-25","Skor uraian (0-100)","Nilai akhir",...D.map((_,k)=>"S"+(k+1))].map(q),
+ rows=G.map(r=>{const v=nilai(r);return[q(r.nama),q(new Date(r.ts).toLocaleString("id-ID")),v.o,v.u===null?"":v.u,v.f===null?"":v.f,...r.res.map((x,k)=>k<25?(x.o?1:0):(r.ur?r.ur[k-25]:""))]});
+ try{const dl=await claude.use("downloads");if(dl)await dl.save({filename:"rekap-bahasa-indonesia-kelas4.csv",data:"\ufeff"+[h,...rows].map(r=>r.join(",")).join("\n")})}catch(e){}}
+const LV=D.map((_,k)=>Math.floor(k/5)+1),LI=[["🏝️","Pulau Pilihan","Pilihan ganda: pilih satu jawaban yang paling benar."],["🌋","Gunung Dua Jawaban","PG kompleks: pilih dua jawaban yang benar."],["🌲","Hutan Benar-Salah","Tentukan pernyataan benar atau salah."],["🏞️","Danau Jodoh","Jodohkan kalimat dengan jawaban yang tepat."],["🕳️","Gua Isian","Isian singkat: ketik jawaban yang tepat."],["🏰","Istana Uraian","Uraian: tulis jawabanmu, guru yang menilai."]];
+let LVL,Q=[],qi=0,lvP=0,lvN=[];
+function intro(l){LVL=l;Q=D.map((_,k)=>k).filter(k=>LV[k]==l);qi=0;i=Q[0];lvP=0;
+ app.innerHTML=`<div class=hero><div class=k>${LI[l-1][0]}</div><h1>${LI[l-1][1]}</h1><p>${LI[l-1][2]}</p><p class=small>${Q.length} soal menunggumu. Semangat, ${esc(name)}!</p><button class=go id=gl>Mulai</button></div>`;
+ $("#gl").onclick=()=>show()}
+let lvD=Array(6).fill(false);
+function menu(){const all=lvD.every(Boolean);
+ app.innerHTML=`<div class=hero><div class=k>🦉</div><h1>Halo, ${esc(name)}!</h1><p>Pilih jenis soal yang ingin kamu kerjakan dulu. Selesaikan keenam jenis soal untuk melihat hasil akhir.</p></div>${LI.map((x,k)=>{const n=Q0(k+1);return`<button class=opt data-l=${k+1} ${lvD[k]?"disabled":""}><b>${x[0]}</b> ${x[1]}<br><span class=small>${x[2]} (${n} soal)${lvD[k]?" ✅ Selesai, nilai "+lvN[k]:""}</span></button>`}).join("")}${all?`<button class=go id=hs>Lihat hasil akhir</button>`:""}`;
+ app.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>intro(+b.dataset.l));if(all)$("#hs").onclick=end}
+const Q0=l=>LV.filter(v=>v==l).length;
+function nxt(){qi++;if(qi<Q.length){i=Q[qi];show()}else lvEnd()}
+function lvEnd(){const mx=Q.reduce((a,k)=>a+(D[k].t=="ur"?0:PT[D[k].t]),0),n=mx?Math.round(lvP/mx*100):100,s=n>=90?3:n>=70?2:n>=50?1:0;lvN[LVL-1]=mx?n:"dinilai guru";lvD[LVL-1]=true;
+ app.innerHTML=`<div class=hero><div class=big>${LI[LVL-1][0]}</div><h1>${LI[LVL-1][1]} selesai!</h1></div><div class=card><div class=stars>${"⭐".repeat(s)}${"☆".repeat(3-s)}</div><h2 style="text-align:center">${mx?"Nilai: "+n:"Jawabanmu terkirim ke guru"}</h2><p class=small style="text-align:center">Jawaban uraian dinilai oleh guru.</p><button class=go id=gl>${lvD.every(Boolean)?"Lihat hasil akhir":"Pilih jenis soal berikutnya"}</button></div>`;
+ $("#gl").onclick=()=>lvD.every(Boolean)?end():menu()}
+title();
+</script>
+</body>
+</html>
